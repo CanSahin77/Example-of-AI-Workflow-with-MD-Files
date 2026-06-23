@@ -1,0 +1,31 @@
+fail_threshold: CRITICAL
+include_domains:
+  - desktop
+  - web
+  - pipeline
+  - dependency
+exclude_domains:
+  - embedded
+  - ai_ml
+ignore_patterns:
+  - node_modules/
+  - dist/
+  - build/
+  - target/
+  - .tauri/
+  - proxies/
+  - thumbnails/
+  - security_report*.md
+  - .security_findings.json
+  - "**/*.test.ts"
+  - "**/__tests__/"
+focus_patterns:
+  # Video editörüne özgü yüksek riskli yüzeyler (bkz. GUVENLIK.md)
+  - src/engine/            # güvenilmeyen medya parse / FFmpeg köprüsü
+  - src/services/plugins/  # eklenti sandbox
+  - src/services/update/   # güncelleme imzası / supply-chain
+  - src/services/account/  # lisans / yetki
+baseline_file: .security_baseline.json
+dependency_audit:
+  enabled: true
+  tools: [npm-audit, cargo-audit, osv-scanner]

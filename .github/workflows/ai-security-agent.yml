@@ -1,0 +1,48 @@
+name: AI Security Agent
+
+# KURGU güvenlik agentı: push / pull request sonrası otomatik statik tarama.
+# Bu workflow yalnızca güvenlik agentının alanına aittir (bkz. GUVENLIK.md).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  security-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout target repo (KURGU)
+        uses: actions/checkout@v4
+        with:
+          path: target
+
+      - name: Checkout security agent (scanner)
+        uses: actions/checkout@v4
+        with:
+          repository: org/AI-Security-CodeReview-Agent
+          path: security-agent
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run scanner on KURGU
+        working-directory: security-agent
+        run: |
+          python main.py ../target \
+            --no-interactive \
+            --severity HIGH \
+            --output ../target/security_report.md \
+            --config ../target/.security-agent.yml
+
+      - name: Upload security report
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-report
+          path: |
+            target/security_report.md
+            target/.security_findings.json

@@ -1,0 +1,15 @@
+# Güvenlik taramasının dışında tutulacak yollar.
+node_modules/
+dist/
+build/
+target/
+.tauri/
+proxies/
+thumbnails/
+# Üretilen güvenlik çıktıları
+security_report*.md
+.security_findings.json
+.security_baseline.json
+# Test dosyaları (kod agentı kapsamı)
+**/*.test.ts
+**/__tests__/

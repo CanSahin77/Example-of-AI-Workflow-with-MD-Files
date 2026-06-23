@@ -1,0 +1,24 @@
+# Bağımlılık / build
+node_modules/
+dist/
+build/
+target/
+.tauri/
+
+# Medya / binary
+proxies/
+thumbnails/
+
+# Güvenlik agentı çıktıları (yerel artefakt)
+security_report*.md
+.security_findings.json
+.security_baseline.json
+
+# Sırlar
+.env
+*.keystore
+*.p12
+
+# OS
+.DS_Store
+Thumbs.db

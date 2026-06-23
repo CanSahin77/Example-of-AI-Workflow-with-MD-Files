@@ -1,0 +1,32 @@
+# Token tasarrufu — bu yollar/agent tarafından OKUNMAZ.
+# Build / bağımlılık
+node_modules/
+dist/
+build/
+target/            # Rust derleme çıktısı
+.tauri/
+
+# Medya ve binary (proje doğası gereği ağır)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.icns
+proxies/
+thumbnails/
+
+# Güvenlik raporu çıktıları (güvenlik agentı üretir)
+security_report*.md
+.security_findings.json
+.security_baseline.json
+
+# Sırlar
+.env
+*.keystore
+*.p12
