@@ -1,4 +1,4 @@
-Bu tamamen farazi bir proje sadece projelerimde kullandığım agent yönlendirme sistemini resmetmesi için rastgele bir proje oluşturuldu benim kullandığım sistem ile. Obsidian ile de bunlar yapılabiliyor aslında ama ben henüz obsidiandan haberim yokken kendim böyle bir yöntem düşündüm ve çok iyi çalıştığını düşünüyorum. 
+Bu tamamen farazi bir proje sadece projelerimde kullandığım agent yönlendirme sistemini resmetmesi için rastgele bir proje oluşturuldu benim kullandığım sistem ile. Obsidian ile de bunlar yapılabiliyor aslında ama ben henüz obsidiandan haberim yokken kendim internette benzerlerini de görerek böyle bir yöntem düşündüm ve çok iyi çalıştığını düşünüyorum. 
 
 Herhangi bir agent'ın yol haritası CLAUDE.md yazmaktadır.
 
