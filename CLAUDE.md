@@ -11,20 +11,13 @@
 ## Proje Tek Cümle
 **KURGU** — Tauri (Rust çekirdek) + React/TypeScript arayüz + FFmpeg medya motoru ile yapılan, **çapraz platform (Windows/macOS/Linux) masaüstü video düzenleme uygulaması**. Hedef: hızlı, frame-accurate, eklenti destekli bir kurgu programı.
 
-## Geliştirici Profili
-- **Kullanıcı:** Tek kişilik stüdyo, ilk büyük masaüstü uygulaması
-- **Kod yetkinliği:** Okur ama yazmaz → Claude yazar, kullanıcı anlar/onaylar
-- **İletişim:** Tamamen Türkçe (sınıf/fonksiyon isimleri İngilizce — best practice)
-- **Tempo:** Plan-sonra-kod, küçük commit, adım adım
-
 ## Çalışma Kuralları (İhlal Etme)
-1. **Türkçe konuş.** Açıklamalar ve yorum satırları Türkçe; semboller İngilizce.
-2. **Plan iste, sonra kodla.** Büyük işe başlamadan kısa plan çıkar, onay al.
-3. **Açıklayarak kodla.** Sadece kod atma — ne yaptığını anlat.
-4. **Terimleri basitleştir.** Bilinmeyen terim çıkarsa `GLOSSARY.md`'ye bak veya ekle.
-5. **Adım adım.** Bir özelliği bitir, test et, commit et, sonra sıradakine geç.
-6. **Küçük commit.** Format: `feat(modül): kısa açıklama`
-7. **Test yazmadan task bitmez.** `core/` ve `features/` saf mantığı için unit test ZORUNLU (UI testi sonraki faza kadar manuel).
+1. **Plan iste, sonra kodla.** Büyük işe başlamadan kısa plan çıkar, onay al.
+2. **Açıklayarak kodla.** Sadece kod atma — ne yaptığını anlat.
+3. **Terimleri basitleştir.** Bilinmeyen terim çıkarsa `GLOSSARY.md`'ye bak veya ekle.
+4. **Adım adım.** Bir özelliği bitir, test et, commit et, sonra sıradakine geç.
+5. **Küçük commit.** Format: `feat(modül): kısa açıklama`
+6. **Test yazmadan task bitmez.** `core/` ve `features/` saf mantığı için unit test ZORUNLU (UI testi sonraki faza kadar manuel).
 
 ## Claude Oturum Protokolü
 
